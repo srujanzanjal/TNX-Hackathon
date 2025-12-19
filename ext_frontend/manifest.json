@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "SiteSage",
+  "version": "1.0.0",
+  "description": "AI chatbot sidebar for any website - RAG-powered, grounded answers",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "scripting",
+    "storage",
+    "webRequest",
+    "sidePanel"
+  ],
+    "icons": {
+    "16": "images/logo.png",
+    "48": "images/logo.png",
+    "128": "images/logo.png"
+  },
+
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "SiteSage - AI Assistant"
+   
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+  "default_path": "popup.html"
+  }
+
+}
